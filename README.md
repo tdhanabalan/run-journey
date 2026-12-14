@@ -1,36 +1,38 @@
-# Run Journey: installable app
+# Dhana · Running Planet Earth (app v2)
 
-Your running dashboard as an app on your phone's home screen. Each time you open it, it asks Strava for any activities after the 8 Dec 2026 snapshot and adds them to the totals, charts and race list. It opens instantly and works offline, showing the last data it fetched.
+A redesign in the style of dhana.run, built as an installable phone app. It has five tabs:
 
-Setup takes about 15 minutes, once.
+- **Home:** your progress ring, a countdown to the next goal race, mission stats, new activities from Strava, and the milestones ahead on the road to Athens.
+- **Goals:** the 2027 season (Paris, Cape Town, Buenos Aires, Shanghai), the Athens finale in November 2028, the continent tracker and your bucket list.
+- **Majors:** your 7 stars, plus Cape Town (star 8) and Shanghai (star 9, still a candidate).
+- **Races:** all 62 marathons and ultras, with a finish-time chart, filters and search.
+- **Journey:** kilometres by year (including the 2027 and 2028 plan), a monthly heat map, distance milestones and your bragging stats.
 
-## 1. Put the app online (GitHub Pages, free)
+## Replace the files on GitHub
 
-1. Sign in at github.com and create a new **public** repository named `run-journey`.
-2. Choose **Add file → Upload files** and drag in everything inside this folder, including the `data` and `icons` folders. Then commit.
-3. Go to **Settings → Pages**. Under "Build and deployment", pick **Deploy from a branch**, choose `main` and `/ (root)`, and save.
-4. After about a minute, the app is live at `https://YOUR-GITHUB-NAME.github.io/run-journey/`.
+1. Unzip this folder.
+2. In your `run-journey` repository on github.com, delete the old files: `shim.js`, `d3.min.js`, `index.html`, `app.js`, `sw.js`, `manifest.webmanifest`, and the `data` and `icons` folders.
+3. Choose **Add file → Upload files**, drag in everything from this folder (including the `data`, `fonts` and `icons` folders), and commit.
+4. GitHub Pages republishes within a minute or two.
 
-The repository holds only your saved summary figures and race list (no Strava passwords or keys), and anyone with the link can see them. Any other static host that serves HTTPS works too.
+Your Strava connection carries over: the app reads the same saved sign-in on your phone. You may need to open the app twice to see the new version, because the first open still shows the old cached copy while the new one downloads in the background. If the icon on your home screen still looks purple, remove it and add it again.
 
-## 2. Create your own Strava API application
+## Edit your plans without touching code
 
-1. On a computer, open https://www.strava.com/settings/api and create an application. Any name works, such as "Run Journey". For Website, use your app link.
-2. Set **Authorization Callback Domain** to `YOUR-GITHUB-NAME.github.io`. That's the domain only: no `https://` and no path.
-3. Keep that page open. You'll need the **Client ID** and **Client Secret**.
+Everything about the goals lives in `data/plan.json`:
 
-## 3. Install it on your phone and connect
+- `season2027`: race names, dates, tags and descriptions. Shanghai is marked as a candidate. Once it's confirmed, change `"status"` to `"Official World Major"`.
+- `athens`: the finale. `date` is set to Sunday 12 November 2028, the expected second Sunday of November. Update it once the date is announced.
+- `annualPlan`: your planned km for 2027 and 2028, shown as dashed bars on the Journey tab.
+- `bucket`, `continents` and `majorNotes`: the matching sections of the app.
 
-**Android (Chrome):** open the app link, then tap **⋮ → Add to Home screen** (or **Install app**). Open it from the new icon, tap **⚙ Settings**, enter the Client ID and Secret, then tap **Connect with Strava**. Allow "View data about your activities" and you'll come back connected.
+Race notes such as "Ran with Ayyas" are stored in `data/marathons.json`, in the `note` field.
 
-**iPhone (Safari):** open the app link, then tap **Share → Add to Home Screen**. Open it from the new icon, tap **⚙ Settings**, enter the Client ID and Secret, then tap **Connect with Strava** and approve on Strava's page.
-- If you return connected, you're done.
-- If Strava sent you back to Safari instead and the icon still says "not connected": in Safari, open ⚙ Settings, tap **Copy setup code**, then open the app from the icon, go to ⚙ Settings, paste the code, and tap **Use setup code**.
+After you change any file, also raise `VERSION` in `sw.js` (for example, to `rj-v3`) so phones pick up the change.
 
-## Good to know
+## How the numbers work
 
-- Your Client Secret and Strava sign-in are stored only on your phone. The app talks directly to Strava.
-- The ↻ button checks Strava again. The app also checks automatically when you return to it after more than 10 minutes.
-- **Disconnect** in Settings removes everything stored on the phone. You can also revoke access at strava.com/settings/apps.
-- The bragging stats and milestones are as of the 8 Dec 2026 snapshot. The totals, charts, race list and Earth projection include new activities.
-- To change the app later, replace the files on GitHub. If you change any file, also raise `VERSION` in `sw.js` (for example, to `rj-v2`) so phones pick up the new copy.
+- **Live totals:** your Strava history to 8 Dec 2026 is saved in the `data` folder. Each time the app opens, it adds every run, walk and hike Strava returns after that date.
+- **Pace needed for Athens:** the kilometres still to go before 40,067 km, divided by the days until the Athens race. This is what puts the 40,075 km line at km 8 of the race.
+- **Kilometres on race day:** your total today, plus that needed pace for each day until the race.
+- **Finish times:** these are Strava elapsed times, which can differ slightly from official chip times.

@@ -1,0 +1,206 @@
+{
+ "athens": {
+  "name": "Athens Marathon · The Authentic",
+  "date": "2028-11-12",
+  "dateNote": "Expected on the second Sunday of November. The 2028 date hasn't been announced yet.",
+  "crossKm": 8,
+  "blurb": "The original route, from the town of Marathon to the marble Panathenaic Stadium. Reach 40,067 km by the start line, then cross 40,075 km at km 8, near the Marathon Tomb, and run the last 34 km as a lap of the planet completed.",
+  "tour": "Lead-in: a 30-day Europe running tour, 14 Oct – 12 Nov 2028, from Portugal through Andalusia, the Riviera, Cinque Terre, Tuscany, Lake Bled, Croatia and Meteora, to Athens."
+ },
+ "season2027": [
+  {
+   "id": "paris",
+   "name": "ASICS Marathon de Paris",
+   "city": "Paris",
+   "country": "France",
+   "flag": "🇫🇷",
+   "continent": "Europe",
+   "date": "2027-04-04",
+   "tags": [
+    "50th edition",
+    "Flat course",
+    "Off the bucket list"
+   ],
+   "blurb": "The 50th running, under its new name, through one of the world's most beautiful cities. The 2027 course hasn't been revealed yet."
+  },
+  {
+   "id": "capetown",
+   "name": "Sanlam Cape Town Marathon",
+   "city": "Cape Town",
+   "country": "South Africa",
+   "flag": "🇿🇦",
+   "continent": "Africa",
+   "date": "2027-05-23",
+   "star": 8,
+   "status": "Official World Major",
+   "tags": [
+    "Star 8",
+    "Continent 5 · Africa",
+    "First year as a Major"
+   ],
+   "blurb": "Africa's first World Marathon Major, confirmed in June 2026. Table Mountain watches over the whole course."
+  },
+  {
+   "id": "buenosaires",
+   "name": "Maratón de Buenos Aires",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "flag": "🇦🇷",
+   "continent": "South America",
+   "date": "2027-09-19",
+   "tags": [
+    "Continent 6 · South America",
+    "Flat and fast",
+    "Southern spring"
+   ],
+   "blurb": "South America's largest marathon: Palermo's parks, the Río de la Plata waterfront, Recoleta and La Boca, usually in cool spring weather."
+  },
+  {
+   "id": "shanghai",
+   "name": "Shanghai Marathon",
+   "city": "Shanghai",
+   "country": "China",
+   "flag": "🇨🇳",
+   "continent": "Asia",
+   "date": "2027-12-05",
+   "dateTbc": true,
+   "star": 9,
+   "status": "Candidate · decision pending",
+   "tags": [
+    "Star 9",
+    "Nine Star medal",
+    "Starts on the Bund"
+   ],
+   "blurb": "Shanghai ran its final World Major assessment on 6 Dec 2026, and the result hasn't been announced yet. If it's confirmed, the first Nine Star medals will be handed out at this race."
+  }
+ ],
+ "majorNotes": {
+  "Chicago": "First World Major (2014), then a first sub-4 here in 2015.",
+  "New York": "The world's biggest marathon, through all five boroughs.",
+  "Berlin": "The world's fastest course: sub-4 in 2018, back again in 2026.",
+  "London": "Ran it 15 days after COVID: Tower Bridge to Buckingham Palace.",
+  "Tokyo": "Shinjuku to the Imperial Palace: the best-organised race in the world.",
+  "Boston": "Heartbreak Hill conquered, and the Six Star medal with it.",
+  "Sydney": "The bonus seventh star: Harbour Bridge to the Opera House."
+ },
+ "continents": [
+  {
+   "name": "North America",
+   "icon": "🌎",
+   "status": "done",
+   "detail": "Canada and the USA, including Hawaiʻi"
+  },
+  {
+   "name": "Europe",
+   "icon": "🌍",
+   "status": "done",
+   "detail": "Amsterdam, Berlin, London, Rome"
+  },
+  {
+   "name": "Asia",
+   "icon": "🌏",
+   "status": "done",
+   "detail": "Singapore, Hyderabad, Tokyo"
+  },
+  {
+   "name": "Oceania",
+   "icon": "🦘",
+   "status": "done",
+   "detail": "TCS Sydney Marathon 2025"
+  },
+  {
+   "name": "Africa",
+   "icon": "🦁",
+   "status": "2027",
+   "detail": "Sanlam Cape Town Marathon · 23 May 2027"
+  },
+  {
+   "name": "South America",
+   "icon": "🌊",
+   "status": "2027",
+   "detail": "Maratón de Buenos Aires · 19 Sep 2027"
+  },
+  {
+   "name": "Antarctica",
+   "icon": "🐧",
+   "status": "future",
+   "detail": "After 2028: King George Island, past penguin colonies"
+  }
+ ],
+ "bucket": [
+  {
+   "name": "Midnight Sun Marathon",
+   "where": "Tromsø, Norway",
+   "flag": "🇳🇴",
+   "when": "June",
+   "line": "Run at midnight under an Arctic sun that never sets."
+  },
+  {
+   "name": "Angkor Empire Marathon",
+   "where": "Siem Reap, Cambodia",
+   "flag": "🇰🇭",
+   "when": "August",
+   "line": "Start at Angkor Wat at sunrise and run through the temples."
+  },
+  {
+   "name": "Big Sur International Marathon",
+   "where": "California, USA",
+   "flag": "🇺🇸",
+   "when": "April",
+   "line": "Highway 1 sea cliffs, Bixby Bridge and a grand piano at halfway."
+  },
+  {
+   "name": "Barcelona Marathon",
+   "where": "Spain",
+   "flag": "🇪🇸",
+   "when": "March",
+   "line": "Mild spring weather, the Sagrada Família and the Gothic Quarter."
+  },
+  {
+   "name": "Vienna City Marathon",
+   "where": "Austria",
+   "flag": "🇦🇹",
+   "when": "April",
+   "line": "Imperial boulevards, and classical music at the aid stations."
+  },
+  {
+   "name": "Stockholm Marathon",
+   "where": "Sweden",
+   "flag": "🇸🇪",
+   "when": "June",
+   "line": "Finish inside the 1912 Olympic Stadium."
+  },
+  {
+   "name": "Seoul Marathon",
+   "where": "South Korea",
+   "flag": "🇰🇷",
+   "when": "March",
+   "line": "Palaces, Olympic heritage and huge crowds."
+  },
+  {
+   "name": "Reykjavik Marathon",
+   "where": "Iceland",
+   "flag": "🇮🇸",
+   "when": "August",
+   "line": "Lava fields, sea air and Hallgrímskirkja."
+  },
+  {
+   "name": "Médoc Marathon",
+   "where": "Bordeaux, France",
+   "flag": "🇫🇷",
+   "when": "September",
+   "line": "Costumes, wine châteaux and tastings along the way."
+  },
+  {
+   "name": "Dingle Marathon",
+   "where": "Kerry, Ireland",
+   "flag": "🇮🇪",
+   "when": "August",
+   "line": "A loop of the Wild Atlantic Way's sea cliffs."
+  }
+ ],
+ "annualPlan": {
+  "2027": 3185,
+  "2028": 2967
+ }
+}
