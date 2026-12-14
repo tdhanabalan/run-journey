@@ -1,6 +1,6 @@
 // Keeps the app shell and snapshot on the phone so the app opens instantly and works offline.
 // Strava requests always go to the network and are never cached here.
-const VERSION = 'rj-v2';
+const VERSION = 'rj-v3';
 const SHELL = ['./', 'index.html', 'app.js', 'manifest.webmanifest',
   'data/summary.json', 'data/annual.json', 'data/monthly.json', 'data/marathons.json', 'data/milestones.json', 'data/plan.json',
   'fonts/bebas-neue-latin-400-normal.woff2', 'fonts/outfit-latin-400-normal.woff2', 'fonts/outfit-latin-500-normal.woff2',
